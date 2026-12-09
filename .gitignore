@@ -4,3 +4,9 @@ DerivedDataCache/
 Binaries/
 .vs/
 *.sln
+
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+*.log
